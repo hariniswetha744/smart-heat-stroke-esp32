@@ -1,0 +1,14 @@
+# Private settings (phone numbers)
+firmware/heat_stroke_esp32/config.h
+
+# Build outputs
+build/
+*.bin
+*.elf
+test/test_heat_logic
+test/*.exe
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
